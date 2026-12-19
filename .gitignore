@@ -6,3 +6,6 @@
 
 # Hydrogen autosaves (state, not config)
 .*.autosave.h2song
+
+# Amp captures (Neural Amp Modeler): not ours to redistribute, keep them locally
+*.nam
